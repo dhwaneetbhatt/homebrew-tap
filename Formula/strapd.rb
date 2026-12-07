@@ -1,30 +1,30 @@
 class Strapd < Formula
   desc "Developer utility belt for encoding, hashing, and data formatting tasks"
   homepage "https://github.com/dhwaneetbhatt/strapd"
-  version "1.5.1"
+  version "1.6.0"
   license "Apache-2.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/dhwaneetbhatt/strapd/releases/download/v1.5.1/strapd-macos-x86_64.tar.gz"
-      sha256 "6e785d9102996bd542d9019ce3a71bcb3ea07cbd71dc9f2e650a36776bad182d"
+      url "https://github.com/dhwaneetbhatt/strapd/releases/download/v1.6.0/strapd-macos-x86_64.tar.gz"
+      sha256 "90c91eeaa9bf20bcd3bea5586cc02e3ce7a282c00c60457fd94375a6f3087293"
     end
 
     on_arm do
-      url "https://github.com/dhwaneetbhatt/strapd/releases/download/v1.5.1/strapd-macos-aarch64.tar.gz"
-      sha256 "73eb2b4c7f85270c274a1aaafe250e49acaa59b10b54d7be154fbe6cedb85bd6"
+      url "https://github.com/dhwaneetbhatt/strapd/releases/download/v1.6.0/strapd-macos-aarch64.tar.gz"
+      sha256 "0fb018b27790801c78ec6a5087f9dc216e1c4134b20ef73701721c53a600516c"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/dhwaneetbhatt/strapd/releases/download/v1.5.1/strapd-linux-x86_64.tar.gz"
-      sha256 "63b451483075a7d08bb8b4c4a19eda511a289aad0967c93be5dd05f30c2fb927"
+      url "https://github.com/dhwaneetbhatt/strapd/releases/download/v1.6.0/strapd-linux-x86_64.tar.gz"
+      sha256 "cfc67b55841be0151046e84efdd04b27a6193c6ec1ff90a53c6fb43d549a180d"
     end
 
     on_arm do
-      url "https://github.com/dhwaneetbhatt/strapd/releases/download/v1.5.1/strapd-linux-aarch64.tar.gz"
-      sha256 "877b86e1c943a23210f6505204cbb7c1cd7cc988108755dbabe5bc061cc27987"
+      url "https://github.com/dhwaneetbhatt/strapd/releases/download/v1.6.0/strapd-linux-aarch64.tar.gz"
+      sha256 "49697025587156d47daa369b08167d3e649b0ed06849a5b5d047e3dd985abe75"
     end
   end
 
